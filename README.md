@@ -8,8 +8,6 @@ An NLP pipeline that classifies news articles as real (`0`) or fake (`1`) using 
 
 ## YouTube Demo
 
-> **TODO:** Replace this placeholder with your unlisted YouTube link before your final push.
-
 [YouTube Walkthrough](https://www.youtube.com/watch?v=uVeo2bWm_LA)
 
 ---
@@ -23,8 +21,8 @@ An NLP pipeline that classifies news articles as real (`0`) or fake (`1`) using 
 ### Step 1 — Clone
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-name>
+git clone https://github.com/Pwongchaiya/CSB320_P2
+cd CSB320_P2
 ```
 
 ### Step 2 — Create a virtual environment
@@ -312,22 +310,5 @@ CSB320_P2/
 ├── welfake_analysis.ipynb                # Secondary dataset notebook
 └── data/
     ├── fake_news_reduced.csv             # Primary dataset
-    └── WELFake_Dataset.csv               # Secondary dataset
+    └── WELFake_Dataset.csv               # Secondary dataset (must download from kaggle and place in this folder before running the notebook)
 ```
-
----
-
-## Rubric Reference
-
-| Criterion | Points |
-|---|---|
-| Experiment Design | /10 |
-| Text Preprocessing & Data Preparation | /15 |
-| Model Implementation & Evaluation | /20 |
-| Results Visualization & Interpretation | /20 |
-| Python Formatting & Structure | /10 |
-| Repository Documentation | /5 |
-| AI Review | /5 |
-| Linting | /5 |
-| Video Overview | /10 |
-| **Total** | **/100** |
