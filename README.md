@@ -270,7 +270,7 @@ Both CSV files must be placed inside the `data/` directory before running either
 | File | Description |
 |---|---|
 | `fake_news_reduced.csv` | Primary dataset — news articles labeled real (`0`) or fake (`1`) |
-| `WELFake_Dataset.csv` | Secondary dataset — 72,134 articles merged from four sources (Kaggle, McIntire, Reuters, BuzzFeed Political), labeled fake (`0`) or real (`1`). Labels are flipped in the notebook to match project convention. Source: [Kaggle](https://www.kaggle.com/datasets/saurabhshahane/fake-news-classification) |
+| `WELFake_Dataset.csv` | Secondary dataset — 72,134 articles merged from four sources (Kaggle, McIntire, Reuters, BuzzFeed Political), labeled fake (`0`) or real (`1`). Labels are flipped in the notebook to match project convention. **Not included in this repo** (233 MB exceeds GitHub's 100 MB limit) — download from [Kaggle](https://www.kaggle.com/datasets/saurabhshahane/fake-news-classification) and place in `data/`. |
 
 See `data_dictionary.txt` for full column definitions, data types, and known limitations for each dataset.
 
