@@ -7511,7 +7511,7 @@ a.anchor-link {
 <!-- End of mermaid configuration --></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
 <main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e5ceb6ec">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=206d3101">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7541,8 +7541,8 @@ a.anchor-link {
 </ul>
 </li>
 <li><a href="#text-preprocessing">Text Preprocessing</a></li>
-<li><a href="#sentiment-feature">Sentiment Feature</a></li>
 <li><a href="#train--test-split">Train / Test Split</a></li>
+<li><a href="#sentiment-feature">Sentiment Feature</a></li>
 <li><a href="#tf-idf-feature-extraction">TF-IDF Feature Extraction</a></li>
 <li><a href="#combine-features">Combine Features</a></li>
 <li><a href="#model-training">Model Training</a></li>
@@ -7562,7 +7562,7 @@ a.anchor-link {
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=196d089c">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=108f6026">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7617,7 +7617,7 @@ a.anchor-link {
     <span class="n">plot_text_length_hist_box</span><span class="p">,</span>
     <span class="n">plot_sentiment_distribution</span><span class="p">,</span>
     <span class="n">add_cleaned_text_column</span><span class="p">,</span>
-    <span class="n">add_sentiment_column</span><span class="p">,</span>
+    <span class="n">compute_sentiment</span><span class="p">,</span>
     <span class="n">split_data</span><span class="p">,</span>
     <span class="n">build_tfidf_features</span><span class="p">,</span>
     <span class="n">combine_features</span><span class="p">,</span>
@@ -7965,7 +7965,7 @@ memory usage: 97.8 KB
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">initial_shape</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">shape</span>
@@ -7996,7 +7996,7 @@ Remaining shape: (2500, 5)
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">display</span><span class="p">(</span><span class="n">df</span><span class="p">[[</span><span class="s2">"text"</span><span class="p">,</span> <span class="s2">"label"</span><span class="p">]]</span><span class="o">.</span><span class="n">isnull</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
@@ -8076,7 +8076,7 @@ dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre>C:\Users\pwong\OneDrive\Documents\Spring 2026\ML\CSB320_P2\helper_functions.py:94: FutureWarning: 
+<pre>C:\Users\pwong\OneDrive\Documents\Spring 2026\ML\CSB320_P2\helper_functions.py:96: FutureWarning: 
 
 Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
 
@@ -8138,12 +8138,12 @@ Passing `palette` without assigning `hue` is deprecated and will be removed in v
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre>C:\Users\pwong\OneDrive\Documents\Spring 2026\ML\CSB320_P2\helper_functions.py:248: FutureWarning: 
+<pre>C:\Users\pwong\OneDrive\Documents\Spring 2026\ML\CSB320_P2\helper_functions.py:250: FutureWarning: 
 
 Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `x` variable to `hue` and set `legend=False` for the same effect.
 
   sns.boxplot(
-C:\Users\pwong\OneDrive\Documents\Spring 2026\ML\CSB320_P2\helper_functions.py:255: UserWarning: set_ticklabels() should only be used with a fixed number of ticks, i.e. after set_ticks() or using a FixedLocator.
+C:\Users\pwong\OneDrive\Documents\Spring 2026\ML\CSB320_P2\helper_functions.py:257: UserWarning: set_ticklabels() should only be used with a fixed number of ticks, i.e. after set_ticks() or using a FixedLocator.
   axes[1].set_xticklabels([f"0 — {negative_label}", f"1 — {positive_label}"])
 </pre>
 </div>
@@ -8307,7 +8307,7 @@ lou dobbs went fakepresident barack obama dobb commentary segment fox news host 
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Verify no empty strings remain after cleaning — an empty cleaned_text</span>
@@ -8339,11 +8339,23 @@ lou dobbs went fakepresident barack obama dobb commentary segment fox news host 
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Sentiment-Feature">Sentiment Feature<a class="anchor-link" href="#Sentiment-Feature">¶</a></h1>
+<h1 id="Train-/-Test-Split">Train / Test Split<a class="anchor-link" href="#Train-/-Test-Split">¶</a></h1>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e1b4cfc1">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e1b4cfc1">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>The train/test split is performed here, <strong>before</strong> TF-IDF vectorisation and <strong>before</strong> the sentiment feature is computed. This ordering is essential for preventing data leakage. If the TF-IDF vectoriser were fit on the full dataset before splitting, the IDF weights would be computed using vocabulary statistics from both the training and test sets, giving the model indirect access to test-set term frequencies at training time and producing overly optimistic evaluation metrics that would not reflect true out-of-sample performance.</p>
+<p>By splitting first and fitting the vectoriser exclusively on training text, the test set remains completely unseen until final evaluation. The same principle applies to the sentiment feature: both TF-IDF vectorisation and TextBlob sentiment scoring are performed on the training and test sets independently after the split. Stratification is applied to ensure both splits reflect the original class distribution, which is especially important for producing a reliable and comparable classification report. The split produces 2,000 training samples (1,046 real, 954 fake) and 500 test samples (261 real, 239 fake).</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0284a106">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8351,78 +8363,13 @@ lou dobbs went fakepresident barack obama dobb commentary segment fox news host 
 <div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">df</span> <span class="o">=</span> <span class="n">add_sentiment_column</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">text_col</span><span class="o">=</span><span class="s2">"cleaned_text"</span><span class="p">,</span> <span class="n">sentiment_col</span><span class="o">=</span><span class="s2">"sentiment"</span><span class="p">)</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="p">[[</span><span class="s2">"cleaned_text"</span><span class="p">,</span> <span class="s2">"sentiment"</span><span class="p">,</span> <span class="s2">"label"</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
-<span class="nb">print</span><span class="p">()</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"label"</span><span class="p">)[</span><span class="s2">"sentiment"</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">4</span><span class="p">))</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell-outputWrapper">
-<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
-</div>
-<div class="jp-OutputArea jp-Cell-outputArea">
-<div class="jp-OutputArea-child">
-<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>                                        cleaned_text  sentiment  label
-0  lou dobbs went fakepresident barack obama dobb...  -0.168182      0
-1  final white house correspondent dinner white h...   0.108566      0
-2  religion progressivism working overtime erase ...   0.097985      0
-3  stunning example morally bankrupt right wing m...   0.071312      0
-4                                                      0.000000      0
-
-        count    mean     std  min     25%     50%     75%   max
-label                                                           
-0      1307.0  0.0483  0.1213 -0.9 -0.0071  0.0432  0.1065  0.85
-1      1193.0  0.0477  0.1041 -0.4 -0.0040  0.0423  0.0954  0.80
-</pre>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0284a106">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Train-/-Test-Split">Train / Test Split<a class="anchor-link" href="#Train-/-Test-Split">¶</a></h1>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4ba77eaf">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>The train/test split is performed here, <strong>before</strong> TF-IDF vectorisation. This ordering is essential for preventing data leakage. If the TF-IDF vectoriser were fit on the full dataset before splitting, the IDF weights would be computed using vocabulary statistics from both the training and test sets, giving the model indirect access to test-set term frequencies at training time and producing overly optimistic evaluation metrics that would not reflect true out-of-sample performance.</p>
-<p>By splitting first and fitting the vectoriser exclusively on training text, the test set remains completely unseen until final evaluation. Stratification is applied to ensure both splits reflect the original class distribution, which is especially important for producing a reliable and comparable classification report. The split produces 2,000 training samples (1,046 real, 954 fake) and 500 test samples (261 real, 239 fake).</p>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=140457d3">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="p">(</span><span class="n">X_train_text</span><span class="p">,</span> <span class="n">X_test_text</span><span class="p">,</span>
- <span class="n">X_train_sentiment</span><span class="p">,</span> <span class="n">X_test_sentiment</span><span class="p">,</span>
- <span class="n">y_train</span><span class="p">,</span> <span class="n">y_test</span><span class="p">)</span> <span class="o">=</span> <span class="n">split_data</span><span class="p">(</span><span class="n">df</span><span class="p">,</span>
-                                <span class="n">text_col</span><span class="o">=</span><span class="s2">"cleaned_text"</span><span class="p">,</span>
-                                <span class="n">sentiment_col</span><span class="o">=</span><span class="s2">"sentiment"</span><span class="p">,</span>
-                                <span class="n">target_col</span><span class="o">=</span><span class="s2">"label"</span><span class="p">,</span>
-                                <span class="n">test_size</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span>
-                                <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">X_train_text</span><span class="p">,</span> <span class="n">X_test_text</span><span class="p">,</span> <span class="n">y_train</span><span class="p">,</span> <span class="n">y_test</span> <span class="o">=</span> <span class="n">split_data</span><span class="p">(</span>
+    <span class="n">df</span><span class="p">,</span>
+    <span class="n">text_col</span><span class="o">=</span><span class="s2">"cleaned_text"</span><span class="p">,</span>
+    <span class="n">target_col</span><span class="o">=</span><span class="s2">"label"</span><span class="p">,</span>
+    <span class="n">test_size</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span>
+    <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">,</span>
+<span class="p">)</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Training samples : </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">y_train</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Test samples     : </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">y_test</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
@@ -8458,6 +8405,54 @@ label
 0    261
 1    239
 Name: count, dtype: int64
+</pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4ba77eaf">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h1 id="Sentiment-Feature">Sentiment Feature<a class="anchor-link" href="#Sentiment-Feature">¶</a></h1><p>TextBlob sentiment polarity is computed separately on the training and test text <strong>after</strong> the train/test split. Although TextBlob uses a fixed pre-built lexicon and does not fit on data the way TF-IDF does, applying sentiment scoring after the split is consistent with the principle that all feature engineering steps should operate on train and test independently. This makes the pipeline boundary explicit: the split defines the data boundary, and every subsequent feature construction step respects it.</p>
+<p>Polarity ranges from −1.0 (most negative) to +1.0 (most positive). The score is computed on the cleaned text for each article in the training and test sets separately.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=140457d3">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">X_train_sentiment</span> <span class="o">=</span> <span class="n">X_train_text</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="n">compute_sentiment</span><span class="p">)</span>
+<span class="n">X_test_sentiment</span>  <span class="o">=</span> <span class="n">X_test_text</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="n">compute_sentiment</span><span class="p">)</span>
+
+<span class="n">train_sent_df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"sentiment"</span><span class="p">:</span> <span class="n">X_train_sentiment</span><span class="p">,</span> <span class="s2">"label"</span><span class="p">:</span> <span class="n">y_train</span><span class="p">})</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Training set sentiment by class:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">train_sent_df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"label"</span><span class="p">)[</span><span class="s2">"sentiment"</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">4</span><span class="p">))</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Training set sentiment by class:
+        count    mean     std  min     25%     50%     75%   max
+label                                                           
+0      1046.0  0.0458  0.1234 -0.9 -0.0069  0.0421  0.1028  0.85
+1       954.0  0.0514  0.1038 -0.4  0.0000  0.0454  0.0975  0.80
 </pre>
 </div>
 </div>
@@ -8537,7 +8532,7 @@ Vocabulary size              : 5000
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [16]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">X_train</span> <span class="o">=</span> <span class="n">combine_features</span><span class="p">(</span><span class="n">X_train_tfidf</span><span class="p">,</span> <span class="n">X_train_sentiment</span><span class="p">)</span>
@@ -8703,7 +8698,7 @@ weighted avg       0.97      0.97      0.97       500
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [19]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">cv_model</span> <span class="o">=</span> <span class="n">RandomForestClassifier</span><span class="p">(</span><span class="n">n_estimators</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">,</span> <span class="n">n_jobs</span><span class="o">=-</span><span class="mi">1</span><span class="p">)</span>
@@ -8745,7 +8740,6 @@ Mean F1: 0.963 | Std: 0.002
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>Looking at the primary dataset's tree visualization output 10 trees, each rendered at max depth 3, trained on the combined 5,001-feature matrix from ~2,000 training samples, here is the prose for that section:</p>
 <p>Ten individual decision trees from the trained forest are visualised at a maximum depth of three splits each. Because the forest was trained on 5,001 features (5,000 TF-IDF dimensions plus the sentiment score), each tree was constructed using a random subset of those features at every split. The visualisations therefore show different root nodes and branching vocabulary across trees, which is the expected behaviour of a Random Forest rather than a sign of instability.
 Reading these trees at depth three reveals which individual terms the model uses as its earliest and most discriminating split points. Root-node features that appear consistently across multiple trees correspond closely to the top feature importances reported in the next section, confirming that those terms provide the cleanest Gini impurity reduction available early in the decision process. Notably, said is the highest-importance term overall (MDI 0.048) and is likely to appear as a root or near-root node in several trees. Deeper nodes show progressively more specialised vocabulary that refines the classification for subsets of articles the root split could not separate cleanly.</p>
 <p>Each tree's leaf nodes indicate the class distribution of training samples that reached that leaf; a leaf with a heavily skewed distribution represents a high-confidence decision region. Because the primary dataset's training set contains only ~2,000 samples, the leaf sample counts are relatively low, which means individual leaves are statistically noisier than they would be on a larger corpus. This is one reason the ensemble average across 200 trees matters so much at this scale: no single tree is reliable on its own, but the majority vote across 200 trees with different random feature subsets produces the stable 97% accuracy observed on the held-out test set.</p>
@@ -8865,7 +8859,7 @@ Reading these trees at depth three reveals which individual terms the model uses
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="application/vnd.jupyter.stderr" tabindex="0">
-<pre>C:\Users\pwong\OneDrive\Documents\Spring 2026\ML\CSB320_P2\helper_functions.py:861: FutureWarning: 
+<pre>C:\Users\pwong\OneDrive\Documents\Spring 2026\ML\CSB320_P2\helper_functions.py:876: FutureWarning: 
 
 Passing `palette` without assigning `hue` is deprecated and will be removed in v0.14.0. Assign the `y` variable to `hue` and set `legend=False` for the same effect.
 
